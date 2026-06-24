@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Salman Ghorbani 👋
 
-<!--
-**Salmanghorbani/Salmanghorbani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am an aspiring Software Developer with a strong interest in Software Engineering and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have more than 18 years of professional experience, including 5 years in IT support and technical services.
+
+Currently, I am learning Python, improving my German language skills, and preparing for a future Ausbildung as a Fachinformatiker für Anwendungsentwicklung.
+
+## Current Focus
+
+* Python
+* Software Development
+* Problem Solving
+* Artificial Intelligence
+* GitHub Projects
+
+## Goals
+
+* Become a Software Developer
+* Build real-world software projects
+* Work in Software Engineering and AI
+
+## Languages
+
+* Persian (Native)
+* German (B1, preparing for B2)
+* English (Basic Working Proficiency)
+
+## Contact
+
+LinkedIn:
+[www.linkedin.com/in/salman-ghorbani-05a982a7](http://www.linkedin.com/in/salman-ghorbani-05a982a7)
+
+Xing:
+[www.xing.com/profile/Salman_Ghorbani](http://www.xing.com/profile/Salman_Ghorbani)

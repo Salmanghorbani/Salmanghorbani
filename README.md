@@ -2,15 +2,15 @@
 
 ## About Me
 
-I am an aspiring Software Developer with a strong interest in Software Engineering and Artificial Intelligence.
+Aspiring Software Developer with a strong interest in Software Engineering and Artificial Intelligence.
 
-I have more than 18 years of professional experience, including 5 years in IT support and technical services.
+I bring more than 18 years of professional experience, including 5 years in IT support and technical services.
 
 Currently, I am learning Python, improving my German language skills, and preparing for a future Ausbildung as a Fachinformatiker für Anwendungsentwicklung.
 
 ## Current Focus
 
-* Python
+* Python Programming
 * Software Development
 * Problem Solving
 * Artificial Intelligence
@@ -20,7 +20,8 @@ Currently, I am learning Python, improving my German language skills, and prepar
 
 * Become a Software Developer
 * Build real-world software projects
-* Work in Software Engineering and AI
+* Start an Ausbildung in Application Development
+* Continue growing in AI and Software Engineering
 
 ## Languages
 
@@ -28,7 +29,7 @@ Currently, I am learning Python, improving my German language skills, and prepar
 * German (B1, preparing for B2)
 * English (Basic Working Proficiency)
 
-## Contact
+## Connect with Me
 
 LinkedIn:
 [www.linkedin.com/in/salman-ghorbani-05a982a7](http://www.linkedin.com/in/salman-ghorbani-05a982a7)
